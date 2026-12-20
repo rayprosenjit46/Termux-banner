@@ -1,0 +1,7 @@
+echo -e "\e[1;32m[ ⚡ ] ACCESSING SECURE MAINFRAME...\e[0m"
+sleep 0.2
+echo -e "\e[1;36m$(figlet -f slant "PROSENJIT")\e[0m"
+echo -e "\e[1;35m ──❖ [ 𝐔𝐋𝐓𝐑𝐀 • 𝐄𝐋𝐈𝐓𝐄 • 𝐂𝐘𝐁𝐄𝐑 • 𝐙𝐎𝐍𝐄 ] ❖──\e[0m"
+echo -e "\e[1;32m 💀 SYSTEM STATUS: \e[1;33m[ FULLY SECURED & UNTRACEABLE ]\e[0m"
+echo -e "\e[1;36m──────────────────────────────────────────────────────────\e[0m\n"
+export PS1="\[\e[1;31m\]┌──[\[\e[1;33m\]⚡Prosenjit⚡\[\e[1;31m\]]─[\[\e[1;36m\]\w\[\e[1;31m\]]\n\[\e[1;31m\]└──╼ \[\e[1;32m\]❯ \[\e[0m\]"
